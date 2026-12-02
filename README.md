@@ -1,4 +1,5 @@
 # ResearchPilot
+# An Autonomous AI Research Assistant
 
 ResearchPilot is a small Python research agent that accepts a natural-language goal, creates a visible plan, orchestrates multiple tools, recovers from an induced failure, and saves a Markdown report plus a JSON execution trace.
 
