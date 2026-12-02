@@ -1,0 +1,16 @@
+flowchart TD
+    A[User goal: CLI] --> B[ResearchAgent]
+    B --> C[Planner: visible execution plan]
+    C --> D[Orchestrator]
+    D --> E[Web Search Tool]
+    E --> F{Search result valid?}
+    F -- No --> G[Retry / log recovery]
+    G --> E
+    F -- Yes --> H[Select useful URLs]
+    H --> I[Page Reader Tool]
+    I --> J[Extract source evidence]
+    D --> K[Calculator Tool]
+    J --> L[Report Builder]
+    K --> L
+    L --> M[Markdown report]
+    L --> N[JSON execution trace]

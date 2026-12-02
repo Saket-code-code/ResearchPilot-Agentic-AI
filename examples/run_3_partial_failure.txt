@@ -1,0 +1,15 @@
+ILLUSTRATIVE OFFLINE TRANSCRIPT — mocked page-reader failure
+$ python -m researchpilot.cli "Research agent evaluation methods"
+
+[PLAN] Execution plan created.
+[TOOL] web_search attempt 1
+[TOOL] page_reader invoked — https://example.org/accessible
+[TOOL] page_reader invoked — https://example.org/blocked
+[WARNING] Could not read https://example.org/blocked: HTTPError: 403 Forbidden
+[TOOL] calculator invoked — 3 * 7
+[DONE] Saved report and JSON trace.
+
+Final output:
+- Accessible page retained as evidence.
+- Blocked page skipped and recorded as a recovery note.
+- Agent completed with partial evidence instead of crashing.

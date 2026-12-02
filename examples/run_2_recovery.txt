@@ -1,0 +1,16 @@
+ILLUSTRATIVE OFFLINE TRANSCRIPT — injected failure, then mocked successful retry
+$ python -m researchpilot.cli "Compare retrieval augmented generation approaches" --demo-failure
+
+[PLAN] Execution plan created.
+[TOOL] web_search attempt 1
+[WARNING] Search failed: InjectedDemoError: simulated temporary timeout
+[TOOL] web_search attempt 2
+[TOOL] page_reader invoked — https://example.org/rag-overview
+[TOOL] calculator invoked — 3 * 7
+[DONE] Saved report and JSON trace.
+
+Recovery result:
+- First search call failed deliberately.
+- Agent logged the error and retried.
+- Retry succeeded; execution continued.
+- Recovery note was retained in the JSON trace and Markdown report.

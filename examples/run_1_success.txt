@@ -1,0 +1,20 @@
+ILLUSTRATIVE OFFLINE TRANSCRIPT — mocked tool responses, not live research
+$ python -m researchpilot.cli "Research recent developments in small language models"
+
+[PLAN] Execution plan created.
+  1. Interpret the goal and identify the research topic.
+  2. Search the live web for relevant, recent public sources.
+  3. Validate search results and select up to three useful pages.
+  4. Read selected pages and extract concise evidence.
+  5. Use the calculator for a simple quantitative check where applicable.
+  6. Synthesize findings, cite source URLs, and disclose limitations.
+  7. Save a structured Markdown report and JSON execution trace.
+[TOOL] web_search attempt 1
+[TOOL] page_reader invoked — https://example.org/research-brief
+[TOOL] calculator invoked — 3 * 7
+[DONE] Saved report to output/research_report_<timestamp>.md and trace to output/run_<timestamp>.json
+
+Final output:
+- 1 readable source (mock example.org page)
+- Calculator smoke-check: 3 * 7 = 21
+- Report and JSON trace saved.
